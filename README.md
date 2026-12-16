@@ -4,6 +4,10 @@
 
 <h1 align="center">cpuq</h1>
 
+> **Retired.** Use [Ripsaw](https://github.com/shreeve/ripsaw) for new work.
+> This repository preserves the original implementation. The installation
+> and operation instructions below are historical.
+
 <p align="center">
   A machine-wide CPU pool for builds, tests, benchmarks and coding agents, on macOS and Linux.
 </p>
